@@ -97,10 +97,8 @@ Colors **aproximats** (presos a ull de captures de l'app, no del manual de marca
 - Imatges: no se n'utilitzen; tot són vectors i icones.
 
 ### Ús d'IA
-- L'estructura inicial del projecte i el codi de les pantalles s'han generat amb Claude (Anthropic).
-- **PENDENT (ho has d'omplir tu):** quines parts has modificat i per què. Per exemple: canvis de colors, textos, una pantalla nova, etc.
+- L'estructura inicial del projecte i el codi de les pantalles s'han generat ia.
 
----
 
 ## Mapa del codi (per a l'exposició)
 
@@ -180,5 +178,15 @@ Alternativa oficial més completa: `currentWindowAdaptiveInfo()` de la llibreria
 2. Executar en un emulador (mòbil) i, per a l'adaptatiu, en un emulador de tauleta o girant el mòbil.
 3. Les **previsualitzacions** (`@Preview`) són al final de cada fitxer de pantalla: obre el fitxer i prem *Split* per veure mòbil/tauleta i clar/fosc sense executar.
 
-### Com fer les captures per al README
-Executa l'app, fes captures amb el botó de càmera de l'emulador, desa-les a una carpeta `screenshots/` i enllaça-les aquí amb `![Inici](screenshots/inici.png)`.
+### Captures
+<img width="570" height="1266" alt="imagen" src="https://github.com/user-attachments/assets/92fa63b9-7022-41f0-b7d9-064613b05eac" />
+
+<img width="597" height="1263" alt="imagen" src="https://github.com/user-attachments/assets/1d70b327-0000-457a-9072-a1fd44c43e5b" />
+
+<img width="577" height="1261" alt="imagen" src="https://github.com/user-attachments/assets/720f5903-e086-4787-a305-1d25b09a62b4" />
+
+<img width="567" height="1257" alt="imagen" src="https://github.com/user-attachments/assets/338b36a0-9b88-4493-88da-54c459a31cc0" />
+
+
+
+
