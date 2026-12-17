@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traducció al CASTELLÀ. Android la fa servir automàticament si el mòbil està en castellà -->
+<resources>
+    <string name="app_name">CaixaBank UI</string>
+    <string name="brand_name">CaixaBank</string>
+
+    <string name="login_welcome">Bienvenido/a a tu banca digital</string>
+    <string name="login_profile_particular">Particulares</string>
+    <string name="login_profile_business">Empresas</string>
+    <string name="login_user">Identificación de usuario</string>
+    <string name="login_pin">PIN de acceso</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_forgot">He olvidado el PIN</string>
+    <string name="login_biometric">Acceder con huella</string>
+    <string name="login_show_pin">Mostrar PIN</string>
+    <string name="login_hide_pin">Ocultar PIN</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_transfer">Operar</string>
+    <string name="nav_cards">Tarjetas</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="title_account_detail">Detalle de la cuenta</string>
+    <string name="back">Volver</string>
+    <string name="notifications">Notificaciones</string>
+
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_total_balance">Saldo total</string>
+    <string name="home_accounts_count">%1$d cuentas</string>
+    <string name="home_accounts">Mis cuentas</string>
+    <string name="home_recent">Últimos movimientos</string>
+    <string name="action_transfer">Transferir</string>
+    <string name="action_bizum">Bizum</string>
+    <string name="action_cards">Tarjetas</string>
+    <string name="action_bills">Recibos</string>
+    <string name="action_remittances">Remesas</string>
+    <string name="action_taxes">Impuestos</string>
+
+    <string name="detail_balance">Saldo disponible</string>
+    <string name="detail_share_iban">Compartir IBAN</string>
+    <string name="detail_movements">Movimientos</string>
+    <string name="detail_no_movements">No hay movimientos</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_income">Ingresos</string>
+    <string name="filter_expenses">Gastos</string>
+
+    <string name="transfer_tab_transfer">Transferencia</string>
+    <string name="transfer_tab_bizum">Bizum</string>
+    <string name="transfer_from">Cuenta de origen</string>
+    <string name="transfer_iban">IBAN del beneficiario</string>
+    <string name="transfer_name">Nombre del beneficiario</string>
+    <string name="transfer_amount">Importe</string>
+    <string name="transfer_concept">Concepto</string>
+    <string name="transfer_instant">Transferencia inmediata</string>
+    <string name="transfer_instant_desc">El importe llega en pocos segundos</string>
+    <string name="transfer_continue">Continuar</string>
+    <string name="transfer_confirm_title">Confirmar operación</string>
+    <string name="transfer_confirm_text">Enviarás %1$s a %2$s.</string>
+    <string name="transfer_done">Operación realizada</string>
+    <string name="transfer_done_desc">Recibirás una notificación cuando se complete.</string>
+    <string name="transfer_new">Nueva operación</string>
+    <string name="bizum_contacts">Contactos recientes</string>
+    <string name="bizum_select_contact">Selecciona un contacto</string>
+    <string name="bizum_send_to">Enviar a %1$s</string>
+    <string name="bizum_send">Enviar Bizum</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="cards_my_cards">Mis tarjetas</string>
+    <string name="cards_available">Disponible</string>
+    <string name="cards_block">Bloquear temporalmente</string>
+    <string name="cards_blocked">Esta tarjeta está bloqueada</string>
+    <string name="cards_mobile_pay">Pago con el móvil</string>
+    <string name="cards_online">Compras por internet</string>
+    <string name="cards_show_pin">Consultar PIN</string>
+    <string name="cards_limits">Límites de la tarjeta</string>
+
+    <string name="profile_type_particular">Cliente particular</string>
+    <string name="profile_type_business">Cliente empresa</string>
+    <string name="profile_appearance">Apariencia</string>
+    <string name="theme_system">Según el sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_dynamic">Color dinámico</string>
+    <string name="theme_dynamic_desc">Usa los colores del fondo de pantalla (Android 12+)</string>
+    <string name="profile_language">Idioma</string>
+    <string name="profile_language_desc">La app sigue el idioma del sistema (catalán o castellano). En Android 13+ se puede cambiar en Ajustes › Aplicaciones › Idioma.</string>
+    <string name="profile_logout">Cerrar sesión</string>
+</resources>

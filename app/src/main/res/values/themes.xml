@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema XML mínim: només per a la finestra abans que Compose dibuixi.
+         Els colors reals de l'app són a ui/theme/Theme.kt -->
+    <style name="Theme.CaixaBankUI" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

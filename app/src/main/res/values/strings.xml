@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Idioma per defecte: CATALÀ. La traducció al castellà és a values-es/strings.xml -->
+<resources>
+    <string name="app_name">CaixaBank UI</string>
+    <string name="brand_name">CaixaBank</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Benvingut/da a la teva banca digital</string>
+    <string name="login_profile_particular">Particulars</string>
+    <string name="login_profile_business">Empreses</string>
+    <string name="login_user">Identificació d\'usuari</string>
+    <string name="login_pin">PIN d\'accés</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_forgot">He oblidat el PIN</string>
+    <string name="login_biometric">Accedir amb empremta</string>
+    <string name="login_show_pin">Mostrar PIN</string>
+    <string name="login_hide_pin">Amagar PIN</string>
+
+    <!-- Navegació -->
+    <string name="nav_home">Inici</string>
+    <string name="nav_transfer">Operar</string>
+    <string name="nav_cards">Targetes</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="title_account_detail">Detall del compte</string>
+    <string name="back">Tornar</string>
+    <string name="notifications">Notificacions</string>
+
+    <!-- Inici -->
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_total_balance">Saldo total</string>
+    <string name="home_accounts_count">%1$d comptes</string>
+    <string name="home_accounts">Els meus comptes</string>
+    <string name="home_recent">Últims moviments</string>
+    <string name="action_transfer">Transferir</string>
+    <string name="action_bizum">Bizum</string>
+    <string name="action_cards">Targetes</string>
+    <string name="action_bills">Rebuts</string>
+    <string name="action_remittances">Remeses</string>
+    <string name="action_taxes">Impostos</string>
+
+    <!-- Detall del compte -->
+    <string name="detail_balance">Saldo disponible</string>
+    <string name="detail_share_iban">Compartir IBAN</string>
+    <string name="detail_movements">Moviments</string>
+    <string name="detail_no_movements">No hi ha moviments</string>
+    <string name="filter_all">Tots</string>
+    <string name="filter_income">Ingressos</string>
+    <string name="filter_expenses">Despeses</string>
+
+    <!-- Transferència i Bizum -->
+    <string name="transfer_tab_transfer">Transferència</string>
+    <string name="transfer_tab_bizum">Bizum</string>
+    <string name="transfer_from">Compte d\'origen</string>
+    <string name="transfer_iban">IBAN del beneficiari</string>
+    <string name="transfer_name">Nom del beneficiari</string>
+    <string name="transfer_amount">Import</string>
+    <string name="transfer_concept">Concepte</string>
+    <string name="transfer_instant">Transferència immediata</string>
+    <string name="transfer_instant_desc">L\'import arriba en pocs segons</string>
+    <string name="transfer_continue">Continuar</string>
+    <string name="transfer_confirm_title">Confirmar operació</string>
+    <string name="transfer_confirm_text">Enviaràs %1$s a %2$s.</string>
+    <string name="transfer_done">Operació realitzada</string>
+    <string name="transfer_done_desc">Rebràs una notificació quan es completi.</string>
+    <string name="transfer_new">Nova operació</string>
+    <string name="bizum_contacts">Contactes recents</string>
+    <string name="bizum_select_contact">Selecciona un contacte</string>
+    <string name="bizum_send_to">Enviar a %1$s</string>
+    <string name="bizum_send">Enviar Bizum</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancel·lar</string>
+
+    <!-- Targetes -->
+    <string name="cards_my_cards">Les meves targetes</string>
+    <string name="cards_available">Disponible</string>
+    <string name="cards_block">Bloquejar temporalment</string>
+    <string name="cards_blocked">Aquesta targeta està bloquejada</string>
+    <string name="cards_mobile_pay">Pagament amb el mòbil</string>
+    <string name="cards_online">Compres per internet</string>
+    <string name="cards_show_pin">Consultar PIN</string>
+    <string name="cards_limits">Límits de la targeta</string>
+
+    <!-- Perfil -->
+    <string name="profile_type_particular">Client particular</string>
+    <string name="profile_type_business">Client empresa</string>
+    <string name="profile_appearance">Aparença</string>
+    <string name="theme_system">Segons el sistema</string>
+    <string name="theme_light">Clar</string>
+    <string name="theme_dark">Fosc</string>
+    <string name="theme_dynamic">Color dinàmic</string>
+    <string name="theme_dynamic_desc">Usa els colors del fons de pantalla (Android 12+)</string>
+    <string name="profile_language">Idioma</string>
+    <string name="profile_language_desc">L\'app segueix l\'idioma del sistema (català o castellà). A Android 13+ es pot canviar a Ajustos › Aplicacions › Idioma.</string>
+    <string name="profile_logout">Tancar sessió</string>
+</resources>
